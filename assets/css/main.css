@@ -1,0 +1,378 @@
+:root {
+  /* First Pass */
+  --eggshell: #E8E4D2;
+  --ash-gray: #9CA39D;
+  --payne-gray: #516168;
+  --prussian-blue: #052033;
+  --tertiary-color: #7A2E3C;
+
+  /* New Colors */
+  --header-red: #aa1516;
+  --white: #ffffff;
+  --black: #000000;
+  --background-cream-white: #e9e3dd;
+
+
+  --header-red-op: #aa151586;
+  --background-cream-white-op: #51616880;
+}
+
+/* General */
+
+body {
+  font-family: 'IBM Plex Serif Regular';
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'IBM Plex Serif Bold';
+}
+
+body {
+  overflow-x: hidden !important;
+  overflow-x: clip !important;
+}
+
+/* Navigation and Hero Secion */
+
+nav {
+  background-color: black !important;
+}
+
+.hero-section h1 {
+  font-family: 'Imperial Script';
+  font-size: 40px;
+  margin: 10px 0 30px;
+}
+
+/* Background Images */
+
+.banner {
+  margin-left: calc(50% - 50vw);
+  width: 100vw;
+  height: 62.5vmin;
+  min-height: 15em;
+  background: linear-gradient(#000, transparent, #000), var(--img) 50%/ cover;
+  background-attachment: fixed;
+  background-blend-mode: multiply;
+}
+.banner:nth-of-type(1) {
+  --img: url("../images/hero-car-00.jpg");
+}
+.banner:nth-of-type(2) {
+  --img: url("../images/hero-car-00.jpg");
+}
+
+/* First Banner */
+.banner:nth-of-type(3) {
+  --img: url("../images/Highlights-0.png");
+}
+
+.banner:nth-of-type(4) {
+  --img: url("../images/Highlights-2.png");
+}
+.banner:nth-of-type(5) {
+  --img: url("../images/Molli-2-bg-removed.png");
+}
+
+.banner:nth-of-type(6) {
+  --img: url("../images/Molli-2-bg-removed.png");
+}
+.banner:nth-of-type(7) {
+  --img: url("../images/Molli-2-bg-removed.png");
+}
+.banner:nth-of-type(8) {
+  --img: url("../images/Molli-2.jpg");
+}
+.banner:nth-of-type(9) {
+  --img: url("../images/Molli-3.jpg");
+}
+.banner:nth-of-type(10) {
+  --img: url("../images/Molli-4-01.jpg");
+}
+
+/* .banner:nth-of-type(11) {
+  --img: url(https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjE0NTg5fQ);
+}
+.banner:nth-of-type(12) {
+  --img: url(https://images.unsplash.com/photo-1530915493757-0677252ffeee?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjE0NTg5fQ);
+}
+.banner:nth-of-type(13) {
+  --img: url(https://images.unsplash.com/photo-1525124541374-b7eaf79d0dbf?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjE0NTg5fQ);
+} */
+
+.client-review-name {
+  font-family: 'Imperial Script';
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.pricing-table {
+  max-width: 1200px;
+  margin: 0 auto 20px;
+}
+
+.plans-sections .col .card-body {
+  background-image: url("../../assets/images/clip-art-strip-blur.png");
+  height: 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.inner-card {
+  background-color: #ffffff9a;
+  border-radius: 10px;
+}
+
+.feature-testimonial h2 {
+  color: var(--header-red) !important;
+}
+
+.featured-card-border {
+  border: 1px solid black !important;
+}
+
+.featured-card {
+  background-color: black !important;
+  border: 1px solid black !important;
+}
+
+/* Buttons */
+
+.btn-elegant {
+  -webkit-tap-highlight-color: transparent;
+  background: #E8E4D2;
+  color: #052033;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+  padding: 0.9rem 1.4rem;
+  font: 600 0.975rem/1 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  letter-spacing: .02em;
+  box-shadow: 0 2px 8px rgba(5,32,51,0.08);
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, border-color .18s ease;
+}
+
+.btn-elegant:hover {
+  background: #e8e4d2a9;
+  color: var(--prussian-blue);
+  box-shadow: 0 6px 16px rgba(5,32,51,0.12);
+  transform: translateY(-1px);
+  border-color: rgba(5,32,51,0.25);
+}
+
+.btn-elegant:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(5,32,51,0.18);
+}
+
+.btn-elegant:focus-visible {
+  outline: none;
+  box-shadow: 0 6px 16px rgba(5,32,51,0.12), 0 0 0 4px rgba(5,32,51,0.18);
+}
+
+.btn-elegant:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 2px 8px rgba(5,32,51,0.08);
+}
+
+.btn-outlined {
+  border: 1px solid var(--prussian-blue);
+}
+
+.btn-outlined:hover {
+  background: #ffffff;
+  color: var(--payne-gray);
+  box-shadow: 0 6px 16px rgba(5,32,51,0.12);
+  transform: translateY(-1px);
+  border-color: rgba(5,32,51,0.12);
+}
+
+.btn-primaries {
+  border: 1px solid black !important;
+  background-color: black !important;
+  color: var(--white);
+}
+
+.btn-primaries:hover {
+  background: #000000c4 !important;
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(5,32,51,0.12);
+  transform: translateY(-1px);
+  border-color: rgba(5,32,51,0.12);
+}
+
+.btn-final {
+  border: 1px solid var(--header-red-op) !important;
+  background-color: var(--header-red-op) !important;
+  color: var(--white);
+}
+
+.btn-final:hover {
+  background: var(--header-red) !important;
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(5,32,51,0.12);
+  transform: translateY(-1px);
+  border-color: var(--header-red);
+}
+
+/* Contact Form */
+
+.pricing-header {
+  background-image: url("../images/clip-art-strip.png");
+  width: 100%;
+  max-width: 600px;
+  height: 100%;
+  background-position: center;
+  background-repeat: repeat;
+  background-size: auto;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form-header-statement {
+  background-color: var(--background-cream-white-op);
+  border-radius: 10px;
+  color: white !important;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.form-container p {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-labels-bg {
+  background-color: var(--background-cream-white-op);
+  border-radius: 10px;
+  color: white !important;
+  padding: 5px 0 5px 10px;
+  width: 35%;
+}
+
+.form-container label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-container input, .form-container select, .form-container textarea, .form-container button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Footer */
+
+.footer-wrapper {
+  font-weight: bold;
+}
+
+.footer-wrapper .nav-item:nth-child(1) {
+  margin-right: 5px;
+}
+
+.footer-wrapper .nav-item:nth-child(2) {
+  margin-right: 5px;
+}
+
+/* Media Queries */
+
+@media screen and (min-width: 1500px) {
+  /* Large Desktop */
+  .carousel-caption {
+    bottom: 20% !important;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .pricing-table {
+    width: 80%;
+    margin: 0 auto 20px;
+  }
+}
+
+/* Tablet Breakpoint */
+@media screen and (max-width: 1000px) {
+  #myCarousel {
+    margin-top: 98px !important;
+  }
+}
+
+@media screen and (max-width: 765px) {
+  .header-push-down {
+    height: 50px;
+  }
+}
+
+/* Mobile Breakpoint */
+@media screen and (max-width: 500px) {
+
+  .header-buttons {
+    display: none !important;
+  }
+
+  .carousel-caption h1, .carousel-caption p {
+    display: none !important;
+  }
+
+  .carousel-item img {
+    display: none;
+  }
+
+  .carousel-item:nth-child(1) {
+    background-image: url(../images/006.png);
+    background-color: #cccccc;
+    height: 70vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .carousel-item:nth-child(2) {
+    background-image: url(../images/Highlights-2.png);
+    background-color: #cccccc;
+    height: 70vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .carousel-item:nth-child(3) {
+    background-image: url(../images/Highlights-3.png);
+    background-color: #cccccc;
+    height: 70vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .btn-img-gallery {
+    width: 170px !important;
+    margin: 0 auto;
+  }
+
+  .row {
+    display: block !important;
+  }
+
+}

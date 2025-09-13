@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image - JavaScript</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <img id="responsiveImg" src="small-image.jpg" alt="Responsive Example">
+
+  <script>
+    const img = document.getElementById("responsiveImg");
+
+    function updateImage() {
+      if (window.innerWidth >= 768) {
+        img.src = "large-image.jpg";
+      } else {
+        img.src = "small-image.jpg";
+      }
+    }
+
+    // Run on load
+    updateImage();
+
+    // Run when resizing
+    window.addEventListener("resize", updateImage);
+  </script>
+</body>
+</html>
